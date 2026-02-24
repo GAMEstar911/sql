@@ -1,0 +1,1 @@
+SELECT job_title, min_salary, max_salary FROM Jobs;

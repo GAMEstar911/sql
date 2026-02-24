@@ -1,0 +1,1 @@
+SELECT job_id, job_title FROM Jobs WHERE min_salary > 10000;

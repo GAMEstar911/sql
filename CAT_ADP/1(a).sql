@@ -1,0 +1,2 @@
+CREATE database if not EXISTS HRDB;
+USE HRDB;
